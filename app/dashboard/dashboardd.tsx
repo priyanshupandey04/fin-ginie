@@ -238,7 +238,7 @@ export default function Dashboardd({ id }: Props) {
             const stats = calculatePlanTrajectory(plan.versions);
 
             return (
-              <motion.div key={plan.id} variants={fadeInUp}>
+              <motion.div key={plan.id} >
                 <Link href={`/dashboard/${plan.id}`} className="block h-full group">
                   <div className="h-full bg-gradient-to-b from-[#0a0d14] to-[#040508] border border-white/5 rounded-3xl p-7 transition-all duration-500 hover:border-emerald-500/40 hover:shadow-[0_10px_50px_-10px_rgba(16,185,129,0.15)] relative overflow-hidden flex flex-col justify-between transform hover:-translate-y-1">
                     
@@ -320,7 +320,7 @@ export default function Dashboardd({ id }: Props) {
           })}
 
           {/* --- CREATE NEW PLAN (AI Model Train CTA) --- */}
-          <motion.div variants={fadeInUp}>
+          <motion.div >
             <Link href="/createPlan" className="block h-full group">
               <div className="h-full bg-gradient-to-br from-blue-900/10 to-indigo-900/5 border border-blue-500/20 border-dashed rounded-3xl p-8 transition-all duration-500 hover:bg-blue-900/20 hover:border-blue-500/50 hover:shadow-[0_0_40px_rgba(59,130,246,0.15)] flex flex-col items-center justify-center text-center min-h-[320px] relative overflow-hidden">
                 
