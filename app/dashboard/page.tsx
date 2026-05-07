@@ -2,7 +2,6 @@ import { getServerSession, Session } from "next-auth";
 import React from "react";
 import { authOptions } from "../api/auth/[...nextauth]/authStuff";
 import { redirect } from "next/navigation";
-import Dashboard from "./Dashboard";
 import Dashboardd from "./dashboardd";
 
 type Props = {};
